@@ -1,55 +1,100 @@
 # COVID-19 Data Visualization
 
-## 📌 Project Overview
+## Project Overview
 
-**COVID-19 Data Visualization** is a Data Analytics and Business Intelligence project developed under the **Computer Science and Engineering (Artificial Intelligence and Machine Learning)** department.
+COVID-19 Data Visualization is a data analytics and interactive dashboard project developed under the Computer Science and Engineering (Artificial Intelligence and Machine Learning) department.
 
-The project focuses on collecting, cleaning, transforming, analyzing, and visualizing COVID-19 data. The raw dataset is processed using Python and Pandas, while interactive charts and a dashboard are created using Plotly and Streamlit.
+The project processes a COVID-19 dataset using Python and Pandas and presents the processed information through an interactive Streamlit dashboard. Plotly is used to generate interactive charts for analyzing COVID-19 cases, deaths, recoveries, and regional comparisons.
 
-The main purpose of the project is to convert raw COVID-19 records into meaningful visual insights that help users understand case trends, deaths, recoveries, active cases, and geographical comparisons.
-
----
-
-## 🎯 Objectives
-
-The main objectives of this project are:
-
-- To collect COVID-19 data from a structured dataset.
-- To load and inspect the dataset.
-- To clean and preprocess the raw data.
-- To handle missing values and duplicate records.
-- To convert data into suitable formats for analysis.
-- To calculate important COVID-19 Key Performance Indicators (KPIs).
-- To analyze COVID-19 trends over time.
-- To compare COVID-19 statistics across different locations.
-- To create interactive charts and visualizations.
-- To develop an interactive COVID-19 dashboard.
-- To provide a simple and understandable representation of COVID-19 data.
-- To provide a foundation for future Artificial Intelligence and Machine Learning extensions.
+The application performs data loading, data validation, data cleaning, data transformation, KPI calculation, data visualization, filtering, and dashboard presentation.
 
 ---
 
-# 🧠 System Workflow
+## Project Objectives
 
-The project follows the complete data visualization pipeline:
+The main objectives of the project are:
+
+- Load COVID-19 data from a CSV dataset.
+- Validate the availability and structure of the dataset.
+- Standardize dataset column names.
+- Handle invalid and missing numeric values.
+- Remove duplicate records.
+- Convert date fields into suitable formats.
+- Generate year and month fields.
+- Calculate COVID-19 Key Performance Indicators.
+- Analyze confirmed cases over time.
+- Analyze deaths and recoveries over time.
+- Compare locations based on confirmed cases.
+- Provide interactive date and location filters.
+- Display the processed dataset.
+- Allow users to download the cleaned dataset.
+
+---
+
+## Technologies Used
+
+### Python
+
+Python is used as the main programming language for implementing the complete data processing and dashboard application.
+
+### Pandas
+
+Pandas is used for:
+
+- Reading the CSV dataset
+- Cleaning data
+- Converting data types
+- Removing duplicate records
+- Grouping data
+- Aggregating COVID-19 values
+- Data transformation
+
+### NumPy
+
+NumPy is included for numerical data processing and numerical operations.
+
+### Plotly
+
+Plotly is used to create interactive visualizations such as:
+
+- Line charts
+- Bar charts
+- Time-series charts
+- Location comparison charts
+
+### Streamlit
+
+Streamlit is used to develop the interactive dashboard interface.
+
+---
+
+## Project Workflow
+
+The project follows the following workflow:
 
 ```text
 COVID-19 Dataset
-       ↓
+       |
+       v
 Data Loading
-       ↓
+       |
+       v
 Data Validation
-       ↓
+       |
+       v
 Data Cleaning
-       ↓
+       |
+       v
 Data Transformation
-       ↓
+       |
+       v
 KPI Calculation
-       ↓
-Data Analysis
-       ↓
+       |
+       v
 Data Visualization
-       ↓
+       |
+       v
 Interactive Dashboard
-       ↓
+       |
+       v
 Analytical Insights
